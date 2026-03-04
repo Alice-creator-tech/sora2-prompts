@@ -6,9 +6,9 @@
 
 This repository focuses on **high-fidelity video prompts** sourced from X (Twitter), Discord, and top prompt engineers. Whether you are looking for **cinematic realism**, **character consistency**, or **complex timeline control**, you will find the most effective inputs here to unlock the full potential of **Sora 2**.
 
-### Sponsor: [Sora Watermark Remover](https://thesorawatermarkremover.com)
+### Sponsor: [Sora Watermark Remover](https://nanabanana2.pro/?utmsource=github_sora2_sponsor)
 
-[<img width="600" height="265" alt="image" src="https://github.com/user-attachments/assets/b087445c-d3ad-4152-8e28-33a5ca49d4b5" />](https://thesorawatermarkremover.com)
+[<img width="600" height="265" alt="image" src="https://github.com/user-attachments/assets/b087445c-d3ad-4152-8e28-33a5ca49d4b5" />](https://nanabanana2.pro/?utmsource=github_sora2_sponsor_banner)
 
 
 ---
